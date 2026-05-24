@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevTools - Free Online Developer Tools</title>
+  <meta name="description" content="Free online developer tools: JSON formatter, Base64, URL encoder, timestamp converter, regex tester, JWT decoder, UUID generator, hash generator, QR code generator, color converter, markdown preview, diff checker.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1><span class="icon">&#9881;</span> <span data-i18n="nav.title">DevTools</span></h1>
+      <p data-i18n="nav.subtitle">12 free online tools for developers</p>
+      <button class="lang-switch" id="lang-switch" onclick="setLanguage(currentLang==='zh'?'en':'zh')" title="Switch Language">EN</button>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section" data-i18n="nav.section.encoding">Encoding</div>
+      <button class="nav-item active" data-tool="json" onclick="navigate('json')">
+        <span class="nav-icon">{ }</span> <span data-i18n="nav.json">JSON Formatter</span>
+      </button>
+      <button class="nav-item" data-tool="base64" onclick="navigate('base64')">
+        <span class="nav-icon">64</span> <span data-i18n="nav.base64">Base64 Encode/Decode</span>
+      </button>
+      <button class="nav-item" data-tool="url" onclick="navigate('url')">
+        <span class="nav-icon">%</span> <span data-i18n="nav.url">URL Encode/Decode</span>
+      </button>
+
+      <div class="nav-section" data-i18n="nav.section.converters">Converters</div>
+      <button class="nav-item" data-tool="timestamp" onclick="navigate('timestamp')">
+        <span class="nav-icon">&#9200;</span> <span data-i18n="nav.timestamp">Timestamp Converter</span>
+      </button>
+      <button class="nav-item" data-tool="color" onclick="navigate('color')">
+        <span class="nav-icon">&#127912;</span> <span data-i18n="nav.color">Color Converter</span>
+      </button>
+
+      <div class="nav-section" data-i18n="nav.section.development">Development</div>
+      <button class="nav-item" data-tool="regex" onclick="navigate('regex')">
+        <span class="nav-icon">.*</span> <span data-i18n="nav.regex">Regex Tester</span>
+      </button>
+      <button class="nav-item" data-tool="jwt" onclick="navigate('jwt')">
+        <span class="nav-icon">&#128274;</span> <span data-i18n="nav.jwt">JWT Decoder</span>
+      </button>
+      <button class="nav-item" data-tool="diff" onclick="navigate('diff')">
+        <span class="nav-icon">&lt;&gt;</span> <span data-i18n="nav.diff">Diff Checker</span>
+      </button>
+      <button class="nav-item" data-tool="markdown" onclick="navigate('markdown')">
+        <span class="nav-icon">M&#8595;</span> <span data-i18n="nav.markdown">Markdown Preview</span>
+      </button>
+
+      <div class="nav-section" data-i18n="nav.section.generators">Generators</div>
+      <button class="nav-item" data-tool="uuid" onclick="navigate('uuid')">
+        <span class="nav-icon">#</span> <span data-i18n="nav.uuid">UUID Generator</span>
+      </button>
+      <button class="nav-item" data-tool="hash" onclick="navigate('hash')">
+        <span class="nav-icon">#</span> <span data-i18n="nav.hash">Hash Generator</span>
+      </button>
+      <button class="nav-item" data-tool="qrcode" onclick="navigate('qrcode')">
+        <span class="nav-icon">&#9633;</span> <span data-i18n="nav.qrcode">QR Code Generator</span>
+      </button>
+    </nav>
+    <div class="sidebar-footer" data-i18n="nav.footer">
+      All tools run locally in your browser. No data is ever sent to any server.
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main" id="main-content">
+    <!-- Rendered by app.js -->
+  </main>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
